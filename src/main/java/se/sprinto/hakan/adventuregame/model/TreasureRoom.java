@@ -7,7 +7,6 @@ public class TreasureRoom implements Room {
     @Override
     public void enterRoom(Player player, UI ui) {
         ui.showMessage("Du hittar en skattkista. Den verkar låst...");
-
         String choice = ui.getInput("Vill du försöka öppna kistan? (ja/nej)");
         if (choice.equalsIgnoreCase("ja")) {
             if (player.hasFoundKey()) {

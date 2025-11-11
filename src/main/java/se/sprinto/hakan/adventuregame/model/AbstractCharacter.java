@@ -15,6 +15,8 @@ public abstract class AbstractCharacter {
 
     public abstract void attack(AbstractCharacter target);
 
+    public abstract void psychicStrengthAttack (AbstractCharacter target);
+
     public String getName() {
         return name;
     }
